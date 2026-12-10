@@ -1,5 +1,9 @@
 # Procesamiento de lenguaje natural: limpieza de texto y análisis de sentimientos
 
+[![CI](https://github.com/sebasmp90/nlp-limpieza-texto-sentimiento-filmaffinity/actions/workflows/ci.yml/badge.svg)](https://github.com/sebasmp90/nlp-limpieza-texto-sentimiento-filmaffinity/actions/workflows/ci.yml)
+
+> **English:** Text-cleaning exercises with pandas and regex, plus a sentiment-analysis pipeline over 50,000 Spanish FilmAffinity movie reviews: cleaning, lemmatization, BoW/TF-IDF and logistic regression.
+
 Dos trabajos del curso de **Procesamiento de Lenguaje Natural (NLP)** de la Universidad Pontificia Bolivariana:
 
 1. **Práctica de limpieza de texto con pandas:** 18 ejercicios resueltos de normalización y extracción sobre texto real "sucio".
