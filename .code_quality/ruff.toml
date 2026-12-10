@@ -93,3 +93,7 @@ max-complexity = 10
 
 [lint.isort]
 known-third-party = ["fastapi", "pydantic"]
+[lint.per-file-ignores]
+# Notebooks: las importaciones van en la celda donde se usan, se redefinen clases
+# entre secciones y las funciones de demostración son largas a propósito.
+"*.ipynb" = ["E402", "F811", "PLR2004", "PLR0912", "PLR0913", "PLR0915", "C901", "S301"]
